@@ -1,0 +1,6 @@
+{
+  "name": "BitGuard Academy",
+  "description": "An interactive digital educational playground to explore error detection and correction protocols, including Parity, Checksum, CRC, and a master error injection simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

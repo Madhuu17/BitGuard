@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@keyframes flip-bit {
+    0% { transform: scale(1); color: inherit; }
+    50% { transform: scale(1.3); color: #ef4444; }
+    100% { transform: scale(1); color: #ef4444; }
+}
+
+.bit-flipped {
+    animation: flip-bit 0.5s ease-in-out forwards;
+}
+
+@keyframes verify-success {
+    0% { background-color: transparent; }
+    50% { background-color: #22c55e; }
+    100% { background-color: transparent; }
+}
+
+.verified-pulse {
+    animation: verify-success 1s ease-in-out;
+}
+
+/* Custom styles */
+.grid-bg {
+    background-size: 24px 24px;
+    background-image:
+        linear-gradient(to right, rgba(226, 232, 240, 0.4) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(226, 232, 240, 0.4) 1px, transparent 1px);
+}
+
+.dark .grid-bg {
+    background-image:
+        linear-gradient(to right, rgba(51, 65, 85, 0.2) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(51, 65, 85, 0.2) 1px, transparent 1px);
+}
