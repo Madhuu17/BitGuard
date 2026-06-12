@@ -1,4 +1,4 @@
-export type TabType = 'overview' | 'parity' | 'checksum' | 'crc' | 'hamming' | 'simulator';
+export type TabType = 'overview' | 'parity' | 'checksum' | 'crc' | 'hamming' | 'text-simulator' | 'simulator';
 
 export interface Polynomial {
   name: string;

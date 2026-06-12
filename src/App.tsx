@@ -6,6 +6,7 @@ import ParityTab from './components/ParityTab';
 import ChecksumTab from './components/ChecksumTab';
 import CrcTab from './components/CrcTab';
 import HammingTab from './components/HammingTab';
+import TextSimulatorTab from './components/TextSimulatorTab';
 import SimulatorTab from './components/SimulatorTab';
 import { TabType } from './types';
 import { Menu, X, Shield, RefreshCw } from 'lucide-react';
@@ -33,6 +34,8 @@ export default function App() {
         return <CrcTab />;
       case 'hamming':
         return <HammingTab />;
+      case 'text-simulator':
+        return <TextSimulatorTab />;
       case 'simulator':
         return <SimulatorTab />;
       default:
@@ -76,6 +79,7 @@ export default function App() {
             { id: 'checksum' as TabType, label: 'Checksum Calculation' },
             { id: 'crc' as TabType, label: 'CRC Polynomial Division' },
             { id: 'hamming' as TabType, label: 'Hamming Code (7,4)' },
+            { id: 'text-simulator' as TabType, label: 'Text → Binary Simulator' },
             { id: 'simulator' as TabType, label: 'Master lab Simulator' },
           ].map((item) => {
             const isActive = activeTab === item.id;

@@ -11,7 +11,8 @@ import {
   Cpu, 
   RefreshCw,
   FlaskConical,
-  Zap
+  Zap,
+  Type
 } from 'lucide-react';
 
 interface SidebarProps {
@@ -27,6 +28,7 @@ export default function Sidebar({ activeTab, setActiveTab, onResetAll }: Sidebar
     { id: 'checksum' as TabType, name: 'Checksum', icon: Calculator, desc: 'Complement sum' },
     { id: 'crc' as TabType, name: 'CRC', icon: Network, desc: 'Polynomial div' },
     { id: 'hamming' as TabType, name: 'Hamming Code', icon: Zap, desc: 'Error correction' },
+    { id: 'text-simulator' as TabType, name: 'Text Translator', icon: Type, desc: 'ASCII to Binary' },
     { id: 'simulator' as TabType, name: 'Master Lab', icon: Cpu, desc: 'Error Injection' },
   ];
 

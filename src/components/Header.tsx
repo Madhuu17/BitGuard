@@ -18,6 +18,7 @@ export default function Header({ activeTab, setActiveTab }: HeaderProps) {
     { id: 'checksum' as TabType, label: 'Checksum' },
     { id: 'crc' as TabType, label: 'CRC' },
     { id: 'hamming' as TabType, label: 'Hamming' },
+    { id: 'text-simulator' as TabType, label: 'Translator' },
     { id: 'simulator' as TabType, label: 'Simulator' },
   ];
 
